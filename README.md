@@ -19,6 +19,22 @@ It is built on the official OpenGD77 source release **R20260131** for the 10 W P
 (`MDUV380_10W_PLUS_FW`). Everything else OpenGD77 does (DMR and FM, hotspot, and so on) is unchanged, and
 every build includes the encryption.
 
+## Status: public development on hold
+
+> [!WARNING]
+> **Public development is paused until I hear back from the U.S. Bureau of Industry and Security (BIS).**
+>
+> OpenTYT includes encryption, and in the U.S., publishing encryption source code is covered by the Export
+> Administration Regulations (EAR). I've contacted BIS to confirm how the project's current and planned privacy
+> features are treated before I publish any more of them. Until they reply:
+>
+> - no new features, branches or builds will be pushed here;
+> - in-progress work stays private;
+> - what is already published (AES-256 and Enhanced Privacy / RC4) stays as it is.
+>
+> This is a precaution, not a sign that anything here has been found to be a problem. I expect public development
+> to resume once BIS replies, and I'll update this notice when it does.
+
 ## Legal
 
 > [!WARNING]
