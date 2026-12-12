@@ -21,7 +21,7 @@ every build includes the encryption.
 
 ## Status: public development on hold
 
-> [!WARNING]
+> [!IMPORTANT]
 > **Public development is paused until I hear back from the U.S. Bureau of Industry and Security (BIS).**
 >
 > OpenTYT includes encryption, and in the U.S., publishing encryption source code is covered by the Export
